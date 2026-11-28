@@ -1,0 +1,10 @@
+name: cs336-basic
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - torch==2.11.0
+      - numpy
